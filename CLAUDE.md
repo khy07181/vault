@@ -1,6 +1,6 @@
 ---
 created: 2026-01-07T12:46
-updated: 2026-01-07T12:46
+updated: 2026-09-14T21:34
 ---
 # CLAUDE.md
 
@@ -52,6 +52,20 @@ Book notes include additional metadata:
 - Private content is kept in `private/` directory
 - Daily notes follow pattern: `private/2_Area/daily/YYYY/YYYY-MM-DD.md`
 - Book notes: `private/2_Area/library/book/[book-name].md`
+
+### Image and Attachment Placement
+Where an image goes depends on which note owns it:
+
+| Note | Attachments go to | Why |
+|------|-------------------|-----|
+| Ordinary notes | `attachment/img/` (PDFs: `attachment/pdf/`) | Shared, committed to git |
+| Private notes, or anything that must stay out of git | `private/attachment/` | `private/` is gitignored |
+| Blog posts | `blog/content/<year>/<post>/img/` | The post's own bundle — see `blog/AGENTS.md` |
+
+A blog post's images belong to that one post and are never shared between posts.
+Never reference an image from outside `blog/content/` in a blog post: Obsidian
+resolves it vault-wide, but Quartz only sees `blog/content/`, so it silently 404s
+on the published site.
 
 ## Templater Syntax
 Templates use Templater plugin syntax:
