@@ -79,7 +79,6 @@
       "key": "R"
     }
   ],
-  "workspace:new-tab": [],
   "deepl:deepl-translate-selection": [
     {
       "modifiers": [
@@ -307,14 +306,6 @@
     }
   ],
   "editor:toggle-checklist-status": [],
-  "insert-current-time": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "T"
-    }
-  ],
   "homepage:open-homepage": [
     {
       "modifiers": [

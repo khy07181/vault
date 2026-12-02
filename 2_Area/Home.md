@@ -1,11 +1,15 @@
 ---
-title: my routines
+title: Home
 aliases:
 tags:
   - homepage
+  - daily
 classification: area
-created: 2024-06-30 23:12
-updated: 2026-08-01T10:31
+created: 2026-03-31T13:47
+updated: 2026-10-03T07:24
+---
+wake-up time : 
+
 ---
 
 ### Recent File
