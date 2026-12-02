@@ -3,13 +3,9 @@ title: Home
 aliases:
 tags:
   - homepage
-  - daily
 classification: area
 created: 2026-03-31T13:47
-updated: 2026-10-03T07:24
----
-wake-up time : 
-
+updated: 2026-12-02T17:44
 ---
 
 ### Recent File
